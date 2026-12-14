@@ -1,0 +1,17 @@
+{
+  "short_name": "Sandeep",
+  "name": "Sandeep Kumar | Full Stack Web & Chatbot Developer",
+  "description": "Portfolio of Sandeep Kumar, B.Tech CSE Student & Full Stack Web and Chatbot Developer.",
+  "icons": [
+    {
+      "src": "/assets/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#09090b",
+  "background_color": "#09090b"
+}
